@@ -1,0 +1,7 @@
+.card { padding: var(--space-4); background-color: var(--white); border-radius: var(--radius); display: flex; flex-direction: column; gap: var(--space-3); border: 1px solid var(--border); }
+.header { display: flex; justify-content: space-between; align-items: flex-start; }
+.titleGroup { display: flex; flex-direction: column; }
+.serviceName { font-size: 15px; font-weight: 700; color: var(--text-main); }
+.petName { font-size: 13px; color: var(--text-sub); margin-top: 2px; }
+.footer { display: flex; flex-wrap: wrap; gap: var(--space-4); border-top: 1px solid var(--bg); padding-top: var(--space-3); color: var(--text-light); font-size: 13px; }
+.meta { display: flex; align-items: center; gap: var(--space-1); }

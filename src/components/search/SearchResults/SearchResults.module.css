@@ -1,0 +1,2 @@
+.feedback { font-size: 14px; color: var(--text-sub); margin-bottom: var(--space-4); font-weight: 500; }
+.emptyBox { padding: var(--space-4) 0; width: 100%; }

@@ -1,0 +1,6 @@
+.layout { display: flex; min-height: 100vh; background-color: var(--bg); }
+.mainContent { flex: 1; overflow-y: auto; display: flex; flex-direction: column; }
+.container { flex: 1; padding: var(--space-8); max-width: 1200px; width: 100%; margin: 0 auto; }
+@media (max-width: 768px) {
+  .container { padding: var(--space-4) var(--space-4) 80px var(--space-4); }
+}

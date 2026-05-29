@@ -1,0 +1,7 @@
+.responsiveWrapper { width: 100%; overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); background-color: var(--white); }
+.table { width: 100%; border-collapse: collapse; font-size: 14px; text-align: left; }
+.table th { background-color: var(--bg); padding: 12px 16px; font-weight: 600; color: var(--text-sub); border-bottom: 1px solid var(--border); text-transform: uppercase; font-size: 11px; letter-spacing: 0.5px; }
+.table td { padding: 14px 16px; border-bottom: 1px solid var(--border); color: var(--text-main); vertical-align: middle; }
+.table tr:last-child td { border-bottom: none; }
+.table tr:hover td { background-color: var(--green-50); }
+.emptyCell { padding: var(--space-8) !important; text-align: center; color: var(--text-light); font-style: italic; }

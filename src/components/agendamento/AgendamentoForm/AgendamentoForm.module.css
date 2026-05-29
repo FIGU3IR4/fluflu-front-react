@@ -1,0 +1,13 @@
+.container { display: flex; flex-direction: column; gap: var(--space-4); width: 100%; }
+.stepsIndicator { display: flex; justify-content: space-between; border-bottom: 1px solid var(--border); padding-bottom: var(--space-2); }
+.stepIndicator { font-size: 12px; font-weight: 600; color: var(--text-light); }
+.stepActive { color: var(--green-600); }
+.formBox { background-color: var(--white); padding: var(--space-2) 0; }
+.stepTitle { font-size: 15px; font-weight: 700; margin-bottom: var(--space-4); color: var(--text-main); }
+.selectsRow { display: flex; flex-direction: column; gap: var(--space-3); }
+.field { display: flex; flex-direction: column; gap: var(--space-1); margin-bottom: var(--space-3); }
+.label { font-size: 11px; text-transform: uppercase; font-weight: 700; color: var(--green-700); }
+.select { padding: 10px 14px; font-family: inherit; font-size: 14px; border-radius: var(--radius); border: 1px solid var(--border); background-color: var(--white); }
+.resumo { background-color: var(--bg); padding: var(--space-4); border-radius: var(--radius); font-size: 14px; display: flex; flex-direction: column; gap: 6px; }
+.actions { display: flex; margin-top: var(--space-6); gap: var(--space-2); justify-content: space-between; }
+.right { margin-left: auto; }

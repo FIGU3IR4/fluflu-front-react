@@ -1,0 +1,7 @@
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--space-6); width: 100%; }
+.skeletonCard { background-color: var(--white); border-radius: var(--radius); border: 1px solid var(--border); overflow: hidden; height: 230px; }
+.shimmerTop { height: 48px; background: #E5E7EB; position: relative; animation: skeletonShimmer 1.5s infinite linear; background: linear-gradient(to right, #F3F4F6 8%, #E5E7EB 18%, #F3F4F6 33%); background-size: 800px 104px; }
+.shimmerBody { padding: var(--space-6) var(--space-4) var(--space-4) var(--space-4); display: flex; flex-direction: column; gap: var(--space-3); }
+.shimmerLineTitle { height: 16px; background-color: #E5E7EB; width: 60%; border-radius: 4px; }
+.shimmerLineText { height: 32px; background-color: #F3F4F6; width: 100%; border-radius: 4px; }
+.shimmerLineBtn { height: 36px; background-color: #E5E7EB; width: 100%; border-radius: 4px; margin-top: auto; }

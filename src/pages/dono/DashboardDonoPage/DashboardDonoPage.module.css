@@ -1,0 +1,18 @@
+.page { display: flex; flex-direction: column; gap: var(--space-8); }
+.header { display: flex; flex-direction: column; gap: var(--space-1); }
+.title { font-size: 22px; font-weight: 800; color: var(--text-main); }
+.subtitle { font-size: 14px; color: var(--text-sub); }
+.gridResumo { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--space-4); }
+.menuCard { display: flex; align-items: center; padding: var(--space-4); gap: var(--space-4); cursor: pointer; border: 1px solid var(--border); background-color: var(--white); position: relative; }
+.menuCard:hover { border-color: var(--green-500); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.iconWrapper { width: 44px; height: 44px; border-radius: var(--radius); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.blue { background-color: #E0F2FE; color: var(--blue); }
+.green { background-color: var(--green-50); color: var(--green-600); }
+.orange { background-color: #FEF3C7; color: var(--yellow); }
+.cardInfo { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.cardTitle { font-size: 15px; font-weight: 700; color: var(--text-main); }
+.cardDesc { font-size: 13px; color: var(--text-sub); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.arrow { color: var(--text-light); position: absolute; top: var(--space-4); right: var(--space-4); }
+.bannerInfo { background-color: var(--green-50); border: 1px solid var(--green-100); }
+.bannerInfo h4 { font-size: 15px; font-weight: 700; color: var(--green-700); margin-bottom: 4px; }
+.bannerInfo p { font-size: 13px; color: var(--green-700); line-height: 1.5; }

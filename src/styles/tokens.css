@@ -1,0 +1,37 @@
+:root {
+  /* Cores */
+  --white:       #FFFFFF;
+  --bg:          #F7FAF8;
+  --bg-card:     #FFFFFF;
+  --green-50:    #F0FDF4;
+  --green-100:   #DCFCE7;
+  --green-500:   #22C55E;
+  --green-600:   #16A34A;
+  --green-700:   #15803D;
+  --text-main:   #111827;
+  --text-sub:    #6B7280;
+  --text-light:  #9CA3AF;
+  --border:      #E5E7EB;
+  --red:         #EF4444;
+  --yellow:      #F59E0B;
+  --blue:        #3B82F6;
+
+  /* Espaços */
+  --space-1: 4px;   --space-2: 8px;   --space-3: 12px;
+  --space-4: 16px;  --space-5: 20px;  --space-6: 24px;
+  --space-8: 32px;  --space-10: 40px; --space-12: 48px;
+
+  /* Sombras */
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.08);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.12);
+
+  /* Bordas */
+  --radius-sm: 8px;
+  --radius:    12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+
+  /* Transições */
+  --transition: 150ms ease;
+}

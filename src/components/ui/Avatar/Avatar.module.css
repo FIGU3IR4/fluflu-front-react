@@ -1,0 +1,6 @@
+.avatar { display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; font-weight: 700; color: var(--white); text-shadow: 0 1px 1px rgba(0,0,0,0.1); }
+.sm { width: 32px; height: 32px; font-size: 12px; }
+.md { width: 42px; height: 42px; font-size: 15px; }
+.lg { width: 64px; height: 64px; font-size: 22px; }
+.green { background: linear-gradient(135deg, var(--green-500), var(--green-700)); }
+.blue { background: linear-gradient(135deg, var(--blue), #1D4ED8); }

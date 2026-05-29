@@ -1,0 +1,18 @@
+.page { max-width: 1200px; margin: 0 auto; padding: var(--space-10) var(--space-4); display: flex; flex-direction: column; gap: var(--space-12); }
+.hero { display: flex; align-items: center; justify-content: space-between; gap: var(--space-6); }
+.heroContent { max-width: 600px; }
+.title { font-size: 32px; font-weight: 800; color: var(--text-main); line-height: 1.2; margin-bottom: var(--space-4); }
+.subtitle { font-size: 16px; color: var(--text-sub); line-height: 1.5; }
+.heroGraphics { width: 220px; height: 220px; display: flex; align-items: center; justify-content: center; }
+.svgShape { width: 100%; height: 100%; }
+.searchSection { margin: 0 auto; width: 100%; }
+.gridSection { display: flex; flex-direction: column; gap: var(--space-4); }
+.sectionTitle { font-size: 18px; font-weight: 700; color: var(--text-main); margin-bottom: var(--space-2); }
+.authModalBody { text-align: center; display: flex; flex-direction: column; gap: var(--space-4); }
+.authText { font-size: 14px; color: var(--text-sub); line-height: 1.5; }
+.authActions { display: flex; flex-direction: column; gap: var(--space-2); }
+@media (max-width: 768px) {
+  .hero { flex-direction: column; text-align: center; gap: var(--space-6); }
+  .heroGraphics { order: -1; width: 150px; height: 150px; }
+  .title { font-size: 24px; }
+}

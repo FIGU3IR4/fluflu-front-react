@@ -1,0 +1,5 @@
+.form { display: flex; flex-direction: column; gap: 4px; }
+.fieldGroup { display: flex; flex-direction: column; gap: var(--space-1); margin-bottom: var(--space-4); }
+.selectLabel { font-size: 11px; text-transform: uppercase; font-weight: 700; color: var(--green-700); letter-spacing: 0.5px; }
+.select { padding: 10px 14px; font-family: inherit; font-size: 14px; border-radius: var(--radius); border: 1px solid var(--border); background-color: var(--white); }
+.submitBtn { margin-top: var(--space-2); width: 100%; }

@@ -1,0 +1,8 @@
+.container { min-height: calc(100vh - 130px); display: flex; align-items: center; justify-content: center; padding: var(--space-4); }
+.card { max-width: 420px; width: 100%; text-align: center; border-top: 4px solid var(--green-600); }
+.title { font-size: 22px; font-weight: 800; color: var(--text-main); margin-bottom: 2px; }
+.subtitle { font-size: 14px; color: var(--text-sub); margin-bottom: var(--space-6); }
+.form { display: flex; flex-direction: column; text-align: left; }
+.btn { width: 100%; margin-top: var(--space-2); }
+.redirect { font-size: 13px; color: var(--text-sub); margin-top: var(--space-4); }
+.link { color: var(--green-600); font-weight: 600; text-decoration: none; }

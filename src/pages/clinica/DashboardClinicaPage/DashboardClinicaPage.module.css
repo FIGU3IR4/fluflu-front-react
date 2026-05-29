@@ -1,0 +1,24 @@
+.page { display: flex; flex-direction: column; gap: var(--space-8); }
+.header { display: flex; flex-direction: column; gap: 2px; }
+.title { font-size: 22px; font-weight: 800; color: var(--text-main); }
+.subtitle { font-size: 14px; color: var(--text-sub); }
+.kpiGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-4); }
+.kpi { padding: var(--space-4); border: 1px solid var(--border); background-color: var(--white); }
+.kpiHead { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--text-sub); font-weight: 500; }
+.kpiIcon { color: var(--text-light); }
+.kpiValue { font-size: 24px; font-weight: 800; color: var(--text-main); margin-top: var(--space-2); display: block; }
+.accent { color: var(--yellow); }
+.dashboardBody { display: grid; grid-template-columns: 1.4fr 1fr; gap: var(--space-6); }
+.chartCard { background-color: var(--white); border: 1px solid var(--border); }
+.cardTitle { font-size: 14px; font-weight: 700; color: var(--text-main); margin-bottom: var(--space-6); }
+.svgWrapper { width: 100%; display: flex; justify-content: center; }
+.svgChart { width: 100%; max-width: 440px; height: auto; overflow: visible; }
+.chartValue { font-size: 11px; font-weight: 700; fill: var(--green-700); }
+.chartLabel { font-size: 10px; font-weight: 500; fill: var(--text-sub); }
+.quickNav { display: flex; flex-direction: column; }
+.navList { display: flex; flex-direction: column; gap: var(--space-2); }
+.navItem { display: flex; justify-content: space-between; align-items: center; background-color: var(--white); border: 1px solid var(--border); padding: var(--space-4); border-radius: var(--radius); cursor: pointer; font-size: 14px; font-weight: 600; color: var(--text-main); transition: all var(--transition); }
+.navItem:hover { border-color: var(--green-600); background-color: var(--green-50); color: var(--green-700); }
+@media (max-width: 900px) {
+  .dashboardBody { grid-template-columns: 1fr; }
+}

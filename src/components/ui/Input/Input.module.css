@@ -1,0 +1,14 @@
+.wrapper { display: flex; flex-direction: column; gap: var(--space-1); margin-bottom: var(--space-4); width: 100%; }
+.label { font-size: 11px; text-transform: uppercase; font-weight: 700; color: var(--green-700); letter-spacing: 0.5px; }
+.inputContainer { position: relative; width: 100%; display: flex; align-items: center; }
+.input {
+  width: 100%; padding: 10px 14px; font-family: inherit; font-size: 14px; border-radius: var(--radius);
+  border: 1px solid var(--border); background-color: var(--white); transition: all var(--transition);
+}
+.input:focus { border-color: var(--green-500); box-shadow: 0 0 0 4px var(--green-100); outline: none; }
+.inputError { border-color: var(--red) !important; }
+.inputError:focus { box-shadow: 0 0 0 4px #FEE2E2 !important; }
+.passPadding { padding-right: var(--space-10); }
+.eyeBtn { position: absolute; right: var(--space-3); background: transparent; border: none; color: var(--text-sub); cursor: pointer; display: flex; align-items: center; }
+.errorText { color: var(--red); font-size: 12px; font-weight: 500; margin-top: 2px; }
+.hintText { color: var(--text-light); font-size: 12px; margin-top: 2px; }
