@@ -15,6 +15,8 @@ import LoginDonoPage from '../pages/public/LoginDonoPage/LoginDonoPage';
 import LoginClinicaPage from '../pages/public/LoginClinicaPage/LoginClinicaPage';
 import CadastroDonoPage from '../pages/public/CadastroDonoPage/CadastroDonoPage';
 import CadastroClinicaPage from '../pages/public/CadastroClinicaPage/CadastroClinicaPage';
+// 1. Importando a nova página pública de Produtos
+import ProdutosPublicPage from '../pages/public/ProdutosPage/ProdutosPage';
 
 // Páginas Dono
 import DashboardDonoPage from '../pages/dono/DashboardDonoPage/DashboardDonoPage';
@@ -26,7 +28,7 @@ import PedidosPage from '../pages/dono/PedidosPage/PedidosPage';
 import DashboardClinicaPage from '../pages/clinica/DashboardClinicaPage/DashboardClinicaPage';
 import VeterinariosPage from '../pages/clinica/VeterinariosPage/VeterinariosPage';
 import ServicosPage from '../pages/clinica/ServicosPage/ServicosPage';
-import ProdutosPage from '../pages/clinica/ProdutosPage/ProdutosPage';
+import ProdutosClinicaPage from '../pages/clinica/ProdutosPage/ProdutosPage'; // Renomeei no import para não dar conflito com a pública
 import AgendamentosClinicaPage from '../pages/clinica/AgendamentosClinicaPage/AgendamentosClinicaPage';
 import LaudosPage from '../pages/clinica/LaudosPage/LaudosPage';
 
@@ -40,7 +42,10 @@ export default function AppRouter() {
         <Route path="/login/clinica" element={<PublicLayout><LoginClinicaPage /></PublicLayout>} />
         <Route path="/cadastro/dono" element={<PublicLayout><CadastroDonoPage /></PublicLayout>} />
         <Route path="/cadastro/clinica" element={<PublicLayout><CadastroClinicaPage /></PublicLayout>} />
-        <Route path="/clinica/:id" element={<PublicLayout><HomePage /></PublicLayout>} />
+        <Route path="/perfil-clinica/:id" element={<PublicLayout><HomePage /></PublicLayout>} />
+        
+        {/* 2. Adicionando a Rota para a Vitrine de Produtos */}
+        <Route path="/produtos" element={<PublicLayout><ProdutosPublicPage /></PublicLayout>} />
 
         {/* Rotas Seguras Dono */}
         <Route path="/dono/*" element={
@@ -68,7 +73,8 @@ export default function AppRouter() {
                   <Route path="dashboard" element={<DashboardClinicaPage />} />
                   <Route path="veterinarios" element={<VeterinariosPage />} />
                   <Route path="servicos" element={<ServicosPage />} />
-                  <Route path="produtos" element={<ProdutosPage />} />
+                  {/* Usando o nome renomeado no import para a área de gestão da clínica */}
+                  <Route path="produtos" element={<ProdutosClinicaPage />} /> 
                   <Route path="agendamentos" element={<AgendamentosClinicaPage />} />
                   <Route path="laudos" element={<LaudosPage />} />
                   <Route path="*" element={<Navigate to="dashboard" replace />} />

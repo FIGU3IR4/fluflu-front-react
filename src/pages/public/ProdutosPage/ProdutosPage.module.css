@@ -1,0 +1,63 @@
+/* Caminho: src/pages/public/ProdutosPage/ProdutosPage.module.css */
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  gap: 1rem;
+}
+
+.title {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.searchBar {
+  width: 100%;
+  max-width: 350px;
+}
+
+/* A mágica da responsividade acontece aqui */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.empty {
+  grid-column: 1 / -1; /* Faz a mensagem de vazio ocupar a linha inteira */
+  text-align: center;
+  padding: 4rem 1rem;
+  color: #6b7280;
+  font-size: 1.125rem;
+  background-color: #f9fafb;
+  border-radius: 8px;
+  border: 1px dashed #d1d5db;
+}
+
+/* Ajustes para telas menores (Celulares) */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .searchBar {
+    max-width: 100%; /* A barra de busca ocupa 100% da largura no celular */
+  }
+
+  .title {
+    font-size: 1.5rem;
+  }
+}

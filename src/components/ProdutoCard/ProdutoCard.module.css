@@ -1,0 +1,69 @@
+/* Caminho: src/components/ProdutoCard/ProdutoCard.module.css */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  height: 100%; /* Garante que todos os cards na grid tenham a mesma altura */
+  border: 1px solid #eaeaea;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.imagePlaceholder {
+  height: 180px;
+  background-color: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #9ca3af;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.info {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; /* Faz a área de info crescer para empurrar o botão para baixo */
+  gap: 0.5rem;
+}
+
+.nome {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1f2937;
+  line-height: 1.4;
+}
+
+.clinica {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.preco {
+  margin: 0.5rem 0 1rem 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #10b981; /* Verde para remeter a dinheiro/preço */
+  margin-top: auto; /* Empurra o preço e o botão sempre para o final do card */
+}
+
+.btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 600;
+}
